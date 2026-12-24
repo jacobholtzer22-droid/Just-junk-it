@@ -2,6 +2,7 @@ import Link from "next/link";
 import { Menu, Phone } from "lucide-react";
 import { site } from "@/site.config";
 import TelLink from "./TelLink";
+import PhoneMenu from "./PhoneMenu";
 
 /**
  * Site header with a real mobile menu — not a desktop nav that wraps.
@@ -61,7 +62,7 @@ export default function Header() {
         </nav>
 
         {/* Mobile menu — no JS required. 48x48 target (min is 44). */}
-        <details className="group relative lg:hidden">
+        <PhoneMenu className="group relative lg:hidden">
           <summary className="flex h-[48px] w-[48px] cursor-pointer list-none items-center justify-center border-2 border-paper/25 text-paper [&::-webkit-details-marker]:hidden">
             <Menu className="h-6 w-6" aria-hidden="true" />
             <span className="sr-only">Open menu</span>
@@ -83,7 +84,7 @@ export default function Header() {
               ))}
             </ul>
           </nav>
-        </details>
+        </PhoneMenu>
       </div>
     </header>
   );
