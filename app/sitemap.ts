@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       // Both division homes are already listed explicitly above.
       .filter((s) => s.slug !== "junk-removal" && s.slug !== "snow-removal")
       .map((s) => ({ path: `/${s.slug}`, priority: 0.8 })),
+    { path: site.grandForks.path, priority: 0.9 },
     { path: "/gallery", priority: 0.6 },
     { path: "/reviews", priority: 0.6 },
     { path: "/service-areas", priority: 0.6 },
