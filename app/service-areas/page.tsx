@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { MapPin, Clock } from "lucide-react";
 import { site } from "@/site.config";
 import { pageMetadata } from "@/lib/seo";
@@ -51,6 +52,18 @@ export default function ServiceAreasPage() {
             Not on the list? Call or text anyway. If you are close to {geo.region} we will
             tell you straight whether we can get to you.
           </p>
+        </div>
+      </section>
+
+      <section className="border-t-2 border-paper/10 bg-surface px-5 py-14 sm:px-6 sm:py-20">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="text-display-sm sm:text-display-md">Also in Grand Forks, North Dakota</h2>
+          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-paper/70">
+            Furniture, appliances, garages and whole-house cleanouts. Same number, same person.
+          </p>
+          <Link href={site.grandForks.path} className="btn-outline mt-8 px-6 py-4 text-lg">
+            Grand Forks junk removal
+          </Link>
         </div>
       </section>
 

@@ -85,6 +85,11 @@ export default function Footer() {
               </li>
             ))}
             <li>
+              <Link href={site.grandForks.path} className="-mx-2 flex min-h-[44px] items-center px-2 text-paper/75 hover:text-paper">
+                Junk Removal in Grand Forks, North Dakota
+              </Link>
+            </li>
+            <li>
               <Link href="/privacy" className="-mx-2 flex min-h-[44px] items-center px-2 text-paper/75 hover:text-paper">
                 Privacy
               </Link>

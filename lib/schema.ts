@@ -43,6 +43,7 @@ export function localBusinessSchema() {
     areaServed: [
       ...site.geo.counties.map((name) => ({ "@type": "AdministrativeArea", name })),
       ...site.geo.cities.map((name) => ({ "@type": "Place", name })),
+      { "@type": "Place", name: site.grandForks.placeName },
     ],
     openingHoursSpecification: [
       {
@@ -92,7 +93,13 @@ export function breadcrumbSchema(trail: { name: string; path: string }[]) {
   };
 }
 
-export function serviceSchema(opts: { name: string; description: string; path: string }) {
+export function serviceSchema(opts: {
+  name: string;
+  description: string;
+  path: string;
+  /** Defaults to the home county. Pass it on a page about a different area. */
+  areaServed?: { "@type": string; name: string }[];
+}) {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
@@ -101,7 +108,8 @@ export function serviceSchema(opts: { name: string; description: string; path: s
     description: opts.description,
     url: `${site.seo.url}${opts.path}`,
     provider: { "@id": BUSINESS_ID },
-    areaServed: site.geo.counties.map((name) => ({ "@type": "AdministrativeArea", name })),
+    areaServed:
+      opts.areaServed ?? site.geo.counties.map((name) => ({ "@type": "AdministrativeArea", name })),
   };
 }
 

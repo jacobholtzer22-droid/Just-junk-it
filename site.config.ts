@@ -167,6 +167,61 @@ export const site = {
   },
 
   /**
+   * GRAND FORKS, ND (added Dec 2026). Trystan is relocating there; Jacob confirmed the SEO
+   * content should cater to it. Kept apart from `geo.cities` (Itasca County towns he named),
+   * and the Grand Rapids pages stay as they are until he says he has stopped working there.
+   *
+   * NOT CONFIRMED, so never claimed: an address or "based in Grand Forks", a move date,
+   * same day service, snow removal or demolition in Grand Forks, or any other town nearby.
+   */
+  grandForks: {
+    path: "/grand-forks-junk-removal",
+    label: "Grand Forks, ND",
+    placeName: "Grand Forks, North Dakota",
+    h1: "Junk Removal in Grand Forks, ND",
+    intro:
+      "Just Junk It hauls junk in Grand Forks, North Dakota. Furniture, appliances, a full garage or a whole house: you point at it, we load it, and it's gone. Trystan, the owner, answers the phone and does the work.",
+    servicesBody:
+      "One item or a whole property. Leave it where it sits. You do not have to drag anything to the curb first.",
+    serviceSlugs: [
+      "furniture-removal",
+      "appliance-removal",
+      "garage-cleanouts",
+      "estate-cleanouts",
+      "yard-waste-removal",
+      "construction-debris-removal",
+    ],
+    proofHeading: "The work so far",
+    proofBody:
+      "Just Junk It also works in Grand Rapids, Minnesota. These photos and Google reviews are from jobs on that side.",
+    beforeKey: "before-02-basement-estate-cleanout",
+    reviewAuthors: ["Lora Budach", "Pete"],
+    /** Rendered visibly on the page and mirrored exactly into FAQPage schema. */
+    faqs: [
+      {
+        id: "gf-areas",
+        q: "Do you do junk removal in Grand Forks?",
+        a: "Yes. If you are just outside Grand Forks, call or text with your address and you will get a straight answer on whether we can get to you.",
+      },
+      {
+        id: "gf-cost",
+        q: "How much does junk removal cost in Grand Forks?",
+        a: "Quotes are free. Tell us the what, where and when, and you get a straight estimate before we start. A photo by text helps.",
+      },
+      {
+        id: "gf-number",
+        q: "Why does your number start with 218?",
+        a: "It is the same number we use in Grand Rapids, Minnesota. Call or text (218) 256-1340 for Grand Forks jobs too.",
+      },
+      {
+        id: "gf-hours",
+        q: "When can I reach you?",
+        a: "Monday through Saturday, 7am to 7pm. Call or text during those hours and you will reach Trystan directly.",
+      },
+    ] as Faq[],
+  },
+
+  /**
    * TWO DIVISIONS. `/` is a chooser; each division has its own home page.
    *
    * SNOW REMOVAL WENT LIVE AUG 2026 on Jacob's instruction, on exactly these confirmed
@@ -667,7 +722,7 @@ export const site = {
     {
       id: "areas",
       q: "What areas do you cover?",
-      a: "Grand Rapids and the surrounding Itasca County area, including Cohasset, Coleraine, Bovey, Marble, Taconite, Pengilly, Nashwauk, Deer River, Bigfork, Hill City and Remer. If your town is not on that list, call anyway and you will get a straight answer.",
+      a: "Grand Rapids and the surrounding Itasca County area, including Cohasset, Coleraine, Bovey, Marble, Taconite, Pengilly, Nashwauk, Deer River, Bigfork, Hill City and Remer. We also haul junk in Grand Forks, North Dakota. If your town is not on that list, call anyway and you will get a straight answer.",
     },
     {
       id: "cost",
@@ -967,6 +1022,11 @@ export const site = {
         path: "/service-areas",
         title: `Junk Removal Service Area | ${GEO_REGION}, Minnesota`,
         description: `Just Junk It covers ${GEO_LEAD}, Cohasset, Coleraine, Bovey, Deer River, Bigfork, Nashwauk and the rest of ${GEO_REGION}, MN. Call or text for a quote.`,
+      },
+      grandForks: {
+        path: "/grand-forks-junk-removal",
+        title: "Junk Removal in Grand Forks, North Dakota | Just Junk It",
+        description: `Junk removal in Grand Forks, ND. Furniture, appliances, garage and estate cleanouts. You point, we load, it's gone. Free quotes. Call or text ${PHONE_DISPLAY}.`,
       },
       reviews: {
         path: "/reviews",
